@@ -78,5 +78,4 @@ For `C = A × B` where A is M×K and B is K×N:
 
 - [Original Rust article](https://medium.com/@owumifestus/under-the-hood-of-matmuls-a-rust-simulation-of-the-tpus-systolic-array-85de46afec4b) — Owumi Festus
 - [Original Rust repo](https://github.com/Ayobami-00/tpu-matmul-simulator-rs) — Ayobami-00
-- [Chewing on Chips substack](https://chewingonchips.substack.com/) — the series that inspired both
 - [Google TPU architecture overview](https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm)
